@@ -11,7 +11,7 @@ I enjoy building tools that solve real problems, and I'm especially interested i
 |---|---|---|
 | [**EpiCore**](https://github.com/HackTimel/EpiCore) | Hackathon *Build AI on Kaspa* (GDG EPITA, Nov 2026): shared, encrypted BNPL credit registry on the Kaspa blockchain. Transparent rules decide, AI explains. **My part:** project idea based on the new EU consumer-credit rule, solvency rule design, specification, implementation with Claude Code. | Python · Streamlit · Kaspa · AES-256-GCM · Claude API |
 | [**Private Lessons App**](https://github.com/ayamssfr/Cours_particuliers) | Mobile app I use daily to manage my tutoring: students, sessions, recurring schedule, payments and agency payouts. | React Native (Expo) · Flask REST API · SQLite |
-| [**Footalyzer**](https://github.com/ayamssfr/footalyzer) | Team project (4 people): desktop app analysing results from the top 5 European football leagues, with rankings, team graphs and a match prediction model. | Python · Tkinter · REST API · Poisson model |
+| [**Footalyzer**](https://github.com/ayamssfr/footalyzer) | Team project (4 people): desktop app analysing results from 8 football leagues, with rankings, team graphs and a score prediction model combining Elo ratings and a Poisson distribution, built on 3,500+ matches. | Python · Tkinter · REST API · NumPy / SciPy |
 
 ## 🛠️ Skills
 
