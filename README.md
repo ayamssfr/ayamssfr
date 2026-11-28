@@ -1,7 +1,7 @@
 # Hi, I'm Aya 👋
 
 Computer Science engineering student at **INSA Lyon** (3rd year, graduating 2029), after INSA's integrated preparatory program.
-I enjoy building tools that solve real problems, and I'm especially interested in **AI**, **finance** and **aerospace** .
+I enjoy building tools that solve real problems, and I'm especially interested in **AI**, **finance** and **aerospace**.
 
 🎯 Looking for a **summer 2027 internship** in software engineering.
 
@@ -9,13 +9,15 @@ I enjoy building tools that solve real problems, and I'm especially interested i
 
 | Project | Description | Stack |
 |---|---|---|
+| [**EpiCore**](https://github.com/HackTimel/EpiCore) | Hackathon *Build AI on Kaspa* (GDG EPITA, Nov 2026): shared, encrypted BNPL credit registry on the Kaspa blockchain. Transparent rules decide, AI explains. **My part:** project idea based on the new EU consumer-credit rule, solvency rule design, specification, implementation with Claude Code. | Python · Streamlit · Kaspa · AES-256-GCM · Claude API |
 | [**Private Lessons App**](https://github.com/ayamssfr/Cours_particuliers) | Mobile app I use daily to manage my tutoring: students, sessions, recurring schedule, payments and agency payouts. | React Native (Expo) · Flask REST API · SQLite |
 | [**Footalyzer**](https://github.com/ayamssfr/footalyzer) | Team project (4 people): desktop app analysing results from the top 5 European football leagues, with rankings, team graphs and a match prediction model. | Python · Tkinter · REST API · Poisson model |
 
 ## 🛠️ Skills
 
 **Languages:** Python · C · C++ · Java · JavaScript · SQL · MATLAB
-**Tools:** Git · Linux · Flask · React Native / Expo · VS Code
+
+**Tools:** Git · Linux · Flask · Streamlit · React Native / Expo · VS Code · Claude Code
 
 ## ✈️ Beyond code
 
